@@ -19,17 +19,19 @@
 
   <header class="head">
     <a class="head-name" href="#top">Eleanor Hart</a>
-    <nav class="head-links" aria-label="Main">
-      <a href="#profile">Profile</a>
-      <a href="#experience">Experience</a>
-      <a href="#expertise">Expertise</a>
-      <a href="#approach">Approach</a>
-      <a href="#fees">Fees</a>
-      <a href="#questions">Questions</a>
-      <a href="#contact">Contact</a>
-    </nav>
     <button class="head-open" type="button" aria-haspopup="dialog" aria-controls="contents">Contents</button>
   </header>
+
+  <!-- Index tabs along the edge of the page, on larger screens -->
+  <nav class="tabs" aria-label="Main">
+    <a href="#profile">I. Profile</a>
+    <a href="#experience">II. Experience</a>
+    <a href="#expertise">III. Expertise</a>
+    <a href="#approach">IV. Approach</a>
+    <a href="#fees">V. Fees</a>
+    <a href="#questions">VI. Questions</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
   <dialog id="contents" class="contents" aria-labelledby="contents-title">
     <div class="contents-top">
@@ -49,143 +51,138 @@
 
   <main id="main">
 
+    <!-- Frontispiece and title page -->
     <section class="cover" id="top" aria-label="Eleanor Hart">
-      <div class="cover-text">
-        <h1>Eleanor <span>Hart</span></h1>
-        <div class="cover-foot">
-          <p>Family Solicitor, London</p>
-          <a class="button button-cream" href="#contact">Arrange a consultation</a>
+      <div class="spread">
+        <div class="title-page">
+          <h1>Eleanor <span>Hart</span></h1>
+          <p class="role">Family Solicitor, London</p>
+          <a class="button" href="#contact">Arrange a consultation</a>
+          <p class="imprint">Concept edition, Kairo Labs</p>
         </div>
+        <!-- To change a photo, replace the file in /images. If one is missing, a flat rectangle shows its name. -->
+        <figure class="plate frontispiece">
+          <div class="plate-area">
+            <span class="plate-name">images/portrait.jpg</span>
+            <img src="images/portrait.jpg" alt="A smiling woman with short curly hair, in a pale striped jacket" fetchpriority="high" onload="this.previousElementSibling.remove()" onerror="this.remove()">
+          </div>
+          <figcaption>Frontispiece. A stock portrait, for illustration.</figcaption>
+        </figure>
       </div>
-      <!-- To change a photo, replace the file in /images. If one is missing, a flat rectangle shows its name. -->
-      <figure class="plate cover-plate">
-        <span class="plate-name">images/portrait.jpg</span>
-        <img src="images/portrait.jpg" alt="A smiling woman with short curly hair, in a pale striped jacket" onerror="this.remove()" fetchpriority="high">
-      </figure>
     </section>
 
     <section class="chapter" id="profile">
-      <h2 class="chapter-head"><span class="numeral">I<i>.</i></span> <span>Profile</span></h2>
-      <div class="chapter-body profile">
-        <div class="prose">
-          <p class="opening">I have spent my working life with families at the point where something has to change. Some arrive certain. Most do not, and there is no need to be.</p>
-          <p>My work covers divorce, arrangements for children, the division of money and property, and agreements made before a wedding. The law is only part of it. The rest is judgement: knowing which points matter, which can be let go, and when a letter would do more harm than a telephone call.</p>
-        </div>
-        <blockquote class="pull"><p>The best outcome is usually the quietest one.</p></blockquote>
-        <figure class="plate profile-plate">
-          <span class="plate-name">images/study.jpg</span>
-          <img src="images/study.jpg" alt="A fountain pen writing on lined paper" loading="lazy" onerror="this.remove()">
+      <h2 class="opener "><span class="numeral">I<i>.</i></span> <span>Profile</span></h2>
+      <div class="columns">
+        <p class="opening">I have spent my working life with families at the point where something has to change. Some arrive certain. Most do not, and there is no need to be.</p>
+        <p>My work covers divorce, arrangements for children, the division of money and property, and agreements made before a wedding. The law is only part of it. The rest is judgement: knowing which points matter, which can be let go, and when a letter would do more harm than a telephone call.</p>
+        <p>I keep a small practice on purpose. You will deal with me from the first conversation to the last, and I will tell you plainly what I think, including when you do not need a solicitor at all.</p>
+        <p>Away from work I am an unhurried gardener, a loyal reader of long novels, and a regular on the early train to the coast.</p>
+      </div>
+      <div class="quote-row">
+        <figure class="plate pen">
+          <div class="plate-area">
+            <span class="plate-name">images/study.jpg</span>
+            <img src="images/study.jpg" alt="A fountain pen writing on lined paper" loading="lazy" onload="this.previousElementSibling.remove()" onerror="this.remove()">
+          </div>
+          <figcaption>Plate I. A letter, begun.</figcaption>
         </figure>
-        <div class="prose profile-end">
-          <p>I keep a small practice on purpose. You will deal with me from the first conversation to the last, and I will tell you plainly what I think, including when you do not need a solicitor at all.</p>
-          <p>Away from work I am an unhurried gardener, a loyal reader of long novels, and a regular on the early train to the coast.</p>
-        </div>
+        <blockquote><p>The best outcome is usually the quietest one.</p></blockquote>
       </div>
     </section>
 
-    <section class="chapter" id="experience">
-      <h2 class="chapter-head"><span class="numeral">II<i>.</i></span> <span>Experience</span></h2>
-      <div class="chapter-body">
-        <p class="example">Example career history, written for this concept. It does not describe any real firm or university.</p>
-        <ol class="career">
+    <section class="chapter ruled" id="experience">
+      <h2 class="opener "><span class="numeral">II<i>.</i></span> <span>Experience</span></h2>
+      <p class="example">Example career history, written for this concept. It does not describe any real firm or university.</p>
+      <ol class="career">
           <li>
             <p class="years">2021 to present</p>
-            <div><h3>Principal solicitor</h3><p class="where">Independent practice, London</p>
-            <p>Advising on divorce, children and finances, with a small number of clients at any one time.</p></div>
+            <div><h3>Principal solicitor</h3><p class="where">Independent practice, London</p><p>Advising on divorce, children and finances, with a small number of clients at any one time.</p></div>
           </li>
           <li>
             <p class="years">2016 to 2021</p>
-            <div><h3>Senior associate, family law</h3><p class="where">Mid-sized practice, central London</p>
-            <p>Led financial cases involving family businesses, pensions and property abroad. Supervised junior solicitors.</p></div>
+            <div><h3>Senior associate, family law</h3><p class="where">Mid-sized practice, central London</p><p>Led financial cases involving family businesses, pensions and property abroad. Supervised junior solicitors.</p></div>
           </li>
           <li>
             <p class="years">2011 to 2016</p>
-            <div><h3>Solicitor, family law</h3><p class="where">Neighbourhood practice, south London</p>
-            <p>Represented parents in disputes about where children live and how their time is shared.</p></div>
+            <div><h3>Solicitor, family law</h3><p class="where">Neighbourhood practice, south London</p><p>Represented parents in disputes about where children live and how their time is shared.</p></div>
           </li>
           <li>
             <p class="years">2009 to 2011</p>
-            <div><h3>Trainee solicitor</h3><p class="where">The same practice, south London</p>
-            <p>Trained in family, property and private client work. Admitted as a solicitor in 2011.</p></div>
+            <div><h3>Trainee solicitor</h3><p class="where">The same practice, south London</p><p>Trained in family, property and private client work. Admitted as a solicitor in 2011.</p></div>
           </li>
           <li>
             <p class="years">2005 to 2009</p>
-            <div><h3>Law degree and professional training</h3><p class="where">University: placeholder</p>
-            <p>Final-year dissertation on how separating parents reach agreement outside court.</p></div>
+            <div><h3>Law degree and professional training</h3><p class="where">University: placeholder</p><p>Final-year dissertation on how separating parents reach agreement outside court.</p></div>
           </li>
-        </ol>
-        <p class="sra">SRA number: placeholder</p>
-      </div>
+      </ol>
+      <p class="sra">SRA number: placeholder</p>
     </section>
 
-    <figure class="plate wide-plate">
-      <span class="plate-name">images/london.jpg</span>
-      <img src="images/london.jpg" alt="Big Ben and the Houses of Parliament under a pale, cloudy sky" loading="lazy" onerror="this.remove()">
-    </figure>
-
-    <section class="chapter" id="expertise">
-      <h2 class="chapter-head"><span class="numeral">III<i>.</i></span> <span>Expertise</span></h2>
+    <section class="chapter dark" id="expertise">
+      <h2 class="opener "><span class="numeral">III<i>.</i></span> <span>Expertise</span></h2>
       <div class="expertise">
-        <article>
-          <h3>Divorce</h3>
-          <p>Sole and joint applications, from the first form to the final order. I keep the paperwork moving so that you can think about everything else.</p>
-        </article>
-        <article>
-          <h3>Children</h3>
-          <p>Where children live, how time is shared, schools, holidays and moving away. Agreed between parents where possible, decided in court where it is not.</p>
-        </article>
-        <article>
-          <h3>Finances</h3>
-          <p>The family home, pensions, savings, businesses and maintenance. We establish what there is, then what is fair, then make it binding.</p>
-        </article>
-        <article>
-          <h3>Prenuptial agreements</h3>
-          <p>Clear, considered agreements made well before the wedding, with full disclosure and separate advice on both sides.</p>
-        </article>
+        <article><h3>Divorce</h3><p>Sole and joint applications, from the first form to the final order. I keep the paperwork moving so that you can think about everything else.</p></article>
+        <article><h3>Children</h3><p>Where children live, how time is shared, schools, holidays and moving away. Agreed between parents where possible, decided in court where it is not.</p></article>
+        <article><h3>Finances</h3><p>The family home, pensions, savings, businesses and maintenance. We establish what there is, then what is fair, then make it binding.</p></article>
+        <article><h3>Prenuptial agreements</h3><p>Clear, considered agreements made well before the wedding, with full disclosure and separate advice on both sides.</p></article>
       </div>
     </section>
 
-    <section class="chapter chapter-dark" id="approach">
-      <h2 class="chapter-head"><span class="numeral">IV<i>.</i></span> <span>Approach</span></h2>
-      <div class="chapter-body">
-        <ol class="steps">
-          <li>
-            <h3>First, we talk.</h3>
-            <p>An hour, in person or by video. You tell me what has happened and what worries you most. You leave knowing where you stand and what your options are.</p>
-          </li>
-          <li>
-            <h3>Then, we plan.</h3>
-            <p>I set out the route I recommend in a short letter, in plain English, with the likely timescale and cost. Nothing begins until you have read it and agreed.</p>
-          </li>
-          <li>
-            <h3>Finally, we settle.</h3>
-            <p>I negotiate first and go to court only when it serves you. Once terms are agreed, I put them into a form that will hold.</p>
-          </li>
-        </ol>
-      </div>
+    <section class="chapter" id="approach">
+      <h2 class="opener "><span class="numeral">IV<i>.</i></span> <span>Approach</span></h2>
+      <ol class="steps">
+        <li><h3>First, we talk.</h3><p>An hour, in person or by video. You tell me what has happened and what worries you most. You leave knowing where you stand and what your options are.</p></li>
+        <li><h3>Then, we plan.</h3><p>I set out the route I recommend in a short letter, in plain English, with the likely timescale and cost. Nothing begins until you have read it and agreed.</p></li>
+        <li><h3>Finally, we settle.</h3><p>I negotiate first and go to court only when it serves you. Once terms are agreed, I put them into a form that will hold.</p></li>
+      </ol>
+      <figure class="plate london">
+          <div class="plate-area">
+            <span class="plate-name">images/london.jpg</span>
+            <img src="images/london.jpg" alt="Big Ben and the Houses of Parliament under a pale, cloudy sky" loading="lazy" onload="this.previousElementSibling.remove()" onerror="this.remove()">
+          </div>
+          <figcaption>Plate II. Westminster, from across the river.</figcaption>
+        </figure>
     </section>
 
-    <section class="chapter" id="fees">
-      <h2 class="chapter-head"><span class="numeral">V<i>.</i></span> <span>Fees</span></h2>
-      <div class="chapter-body">
+    <section class="chapter fees-chapter" id="fees">
+      <div class="bill">
+        <h2 class="opener "><span class="numeral">V<i>.</i></span> <span>Fees</span></h2>
         <p class="example">Example prices, invented for this concept. They are not an offer of legal services.</p>
-        <table class="fees">
-          <thead><tr><th scope="col">Service</th><th scope="col">Example fee</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">First consultation<small>One hour, with a written summary</small></th><td>£180</td></tr>
-            <tr><th scope="row">Uncontested divorce<small>Fixed fee, sole or joint application</small></th><td>£950</td></tr>
-            <tr><th scope="row">Financial consent order<small>Fixed fee, where terms are already agreed</small></th><td>£1,200</td></tr>
-            <tr><th scope="row">Prenuptial agreement<small>Depends on the assets involved</small></th><td>£2,800 <span>upwards</span></td></tr>
-            <tr><th scope="row">Children and contested finances<small>Hourly rate, with a written estimate at each stage</small></th><td>£290 <span>an hour</span></td></tr>
-          </tbody>
-        </table>
+        <dl>
+          <div class="fee">
+            <dt>First consultation</dt>
+            <dd class="price">£180</dd>
+            <dd class="note">One hour, with a written summary</dd>
+          </div>
+          <div class="fee">
+            <dt>Uncontested divorce</dt>
+            <dd class="price">£950</dd>
+            <dd class="note">Fixed fee, sole or joint application</dd>
+          </div>
+          <div class="fee">
+            <dt>Financial consent order</dt>
+            <dd class="price">£1,200</dd>
+            <dd class="note">Fixed fee, where terms are already agreed</dd>
+          </div>
+          <div class="fee">
+            <dt>Prenuptial agreement</dt>
+            <dd class="price">£2,800</dd>
+            <dd class="note">Upwards of this, depending on the assets involved</dd>
+          </div>
+          <div class="fee">
+            <dt>Contested matters</dt>
+            <dd class="price">£290 <span>an hour</span></dd>
+            <dd class="note">With a written estimate at each stage</dd>
+          </div>
+        </dl>
         <p class="fine">All example prices include VAT. Court fees and the cost of other experts, such as barristers or valuers, are separate.</p>
       </div>
     </section>
 
-    <section class="chapter" id="questions">
-      <h2 class="chapter-head"><span class="numeral">VI<i>.</i></span> <span>Questions</span></h2>
-      <div class="chapter-body">
+    <section class="chapter questions" id="questions">
+      <h2 class="opener side"><span class="numeral">VI<i>.</i></span> <span>Questions</span></h2>
+      <div>
         <div class="faq">
           <details>
             <summary>How long does a divorce take?</summary>
@@ -216,36 +213,39 @@
       </div>
     </section>
 
-    <section class="chapter contact" id="contact">
-      <h2 class="contact-head">Arrange a consultation</h2>
-      <div class="chapter-body">
-        <p class="contact-note" id="form-note">This is a demonstration form. Nothing you type is sent or stored, so please do not enter real details.</p>
+    <section class="chapter dark contact" id="contact">
+      <div class="contact-intro">
+        <h2>Arrange a consultation</h2>
+        <p id="form-note">This is a demonstration form. Nothing you type is sent or stored, so please do not enter real details.</p>
+      </div>
+      <div class="letter">
         <!-- method="dialog" outside a <dialog> never submits, so no data leaves the page even without JavaScript.
              Fields deliberately have no name attribute. -->
         <form method="dialog" aria-describedby="form-note" autocomplete="off">
+          <p class="salutation">Dear Eleanor,</p>
           <div class="field">
-            <label for="f-name">Your name</label>
+            <label for="f-name">My name is</label>
             <input id="f-name" type="text" required aria-describedby="e-name">
             <p class="error" id="e-name"></p>
           </div>
           <div class="field">
-            <label for="f-email">Email address</label>
+            <label for="f-topic">and I would like to talk about</label>
+            <select id="f-topic">
+              <option>something I am not sure how to name</option>
+              <option>divorce</option>
+              <option>my children</option>
+              <option>finances</option>
+              <option>a prenuptial agreement</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-email">You can reply to my email,</label>
             <input id="f-email" type="email" inputmode="email" required aria-describedby="e-email">
             <p class="error" id="e-email"></p>
           </div>
-          <div class="field field-wide">
-            <label for="f-topic">What would you like to discuss?</label>
-            <select id="f-topic">
-              <option>I am not sure yet</option>
-              <option>Divorce</option>
-              <option>Children</option>
-              <option>Finances</option>
-              <option>Prenuptial agreement</option>
-            </select>
-          </div>
-          <div class="field field-wide">
-            <label for="f-message">A few words about your situation <span>(optional)</span></label>
-            <textarea id="f-message" rows="4"></textarea>
+          <div class="field field-long">
+            <label for="f-message">It may help to know that <span>(optional)</span></label>
+            <textarea id="f-message" rows="3"></textarea>
           </div>
           <button class="button" type="submit">Try the demo form</button>
         </form>
@@ -262,7 +262,7 @@
     <p class="foot-main">Concept project by Kairo Labs. Not a real solicitor.</p>
     <p>SRA number: placeholder</p>
     <p>Stock photographs from Unsplash.</p>
-    <a href="#top">Back to the cover</a>
+    <a href="#top">Back to the title page</a>
   </footer>
 </body>
 </html>

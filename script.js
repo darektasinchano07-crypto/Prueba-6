@@ -3,8 +3,19 @@ const head = document.querySelector('.head');
 new IntersectionObserver(([entry]) => head.classList.toggle('past-cover', !entry.isIntersecting))
   .observe(document.querySelector('.cover h1'));
 
+// Index tabs: mark the chapter being read.
+const tabs = [...document.querySelectorAll('.tabs a')];
+const reading = new IntersectionObserver((entries) => {
+  for (const { target, isIntersecting } of entries) {
+    const tab = tabs.find((a) => a.hash === '#' + target.id);
+    if (isIntersecting) tab?.setAttribute('aria-current', 'true');
+    else tab?.removeAttribute('aria-current');
+  }
+}, { rootMargin: '-45% 0px -55% 0px' });
+document.querySelectorAll('.chapter').forEach((chapter) => reading.observe(chapter));
+
 // Soft fades as each part of a chapter comes into view.
-const parts = document.querySelectorAll('.chapter-head, .chapter-body:not(.profile), .profile > *, .expertise, .wide-plate, .contact-head');
+const parts = document.querySelectorAll('.chapter > *:not(.bill), .bill > *');
 const fades = new IntersectionObserver((entries) => {
   for (const entry of entries) {
     if (!entry.isIntersecting) continue;
