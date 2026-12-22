@@ -106,7 +106,7 @@ body:has(.contents[open]) { overflow: hidden; }
 .cover-foot { margin-top: 1.25rem; }
 .cover-foot p { font: 400 1.0625rem/1.4 var(--serif); margin-bottom: 1.125rem; }
 .cover-plate { flex: 1; min-height: 20rem; background: var(--plate-dark); color: var(--cream); }
-.wide-plate img { object-position: 50% 22%; }
+.wide-plate img { object-position: 50% 29%; }
 .cover-plate img { object-position: 50% 27%; }
 
 /* Chapters */
@@ -261,7 +261,7 @@ form .button { justify-self: start; }
   .profile-end { align-self: end; padding-left: 2.5rem; }
 
   .career h3 { font-size: 1.5rem; }
-  .wide-plate { height: 28vw; }
+  .wide-plate { height: 33vw; max-height: 36rem; }
   .expertise h3, .steps h3 { font-size: 1.75rem; }
   .expertise { margin-left: var(--margin); }
   .steps li { display: grid; grid-template-columns: 2fr 3fr; gap: 2rem; padding-block: 1.5rem 2rem; }
