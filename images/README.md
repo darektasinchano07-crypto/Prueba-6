@@ -1,9 +1,11 @@
-# Fotos pendientes
+# Fotos
 
-Guarda cada foto aquí con el nombre exacto. Sustituye sola al rectángulo.
+Fotos de archivo de Unsplash, bajo la licencia de Unsplash (uso gratuito, también comercial; la atribución no es obligatoria). Para cambiar una, sustituye el archivo por otro con el mismo nombre.
 
-| Archivo | Dónde aparece | Formato recomendado | Qué mostrar |
-| --- | --- | --- | --- |
-| `portrait.jpg` | Portada | Vertical 4:5, 1600 × 2000 px | Retrato de Eleanor, fondo liso y oscuro, luz de ventana. Cara centrada en el tercio superior: en móvil se recorta en horizontal. |
-| `study.jpg` | I. Profile | Vertical 4:5, 1600 × 2000 px | Escritorio junto a una ventana, papel, libros. Sin personas ni símbolos legales. |
-| `london.jpg` | Entre II y III | Horizontal 2:1, 2880 × 1440 px | Calle residencial tranquila de Londres, luz suave, sin placas ni comercios reconocibles. |
+| Archivo | Dónde aparece | Origen |
+| --- | --- | --- |
+| `portrait.jpg` | Portada | https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e |
+| `study.jpg` | I. Profile | https://images.unsplash.com/photo-1455390582262-044cdead277a |
+| `london.jpg` | Entre II y III | https://images.unsplash.com/photo-1505761671935-60b3a7427bad |
+
+La persona del retrato aparece en una foto de archivo y no tiene relación con el personaje ficticio. Autores pendientes de confirmar.
