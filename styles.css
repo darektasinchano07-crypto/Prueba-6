@@ -6,6 +6,7 @@
 :root {
   --burgundy: #5A1A25;
   --cream: #F6F0E6;
+  color-scheme: light;
   --ink: #1E1A1A;
   --soft: #5D5350;              /* ink, eased towards cream */
   --plate: #E5DACB;             /* paper of the plates, and of any missing photo */
@@ -78,7 +79,8 @@ body:has(.contents[open]) { overflow: hidden; }
 
 /* Plates: photographs printed in one ink on the paper. Without the file, a flat rectangle with its name */
 .plate-area { position: relative; isolation: isolate; overflow: hidden; background: var(--plate); color: var(--soft); }
-.plate-area img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; color: transparent; filter: grayscale(1) contrast(1.06) brightness(1.06); mix-blend-mode: multiply; }
+.plate-area:not(:has(.plate-name)) { background: #F1E8DB; }
+.plate-area img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; color: transparent; filter: grayscale(1) contrast(1.05) brightness(1.16); mix-blend-mode: multiply; }
 .plate-name { position: absolute; left: 1rem; bottom: .85rem; font-size: .9375rem; line-height: 1.3; }
 .plate figcaption { margin-top: .75rem; font: italic 400 .875rem/1.45 var(--serif); color: var(--soft); }
 
@@ -128,7 +130,7 @@ body:has(.contents[open]) { overflow: hidden; }
 .years { font: italic 400 1rem/1.5 var(--serif); color: var(--burgundy); margin-bottom: .2rem; }
 .career h3 { font-size: 1.4375rem; }
 .where { color: var(--soft); margin: .2rem 0 .5rem; }
-.sra { text-align: center; margin-top: 2.5rem; }
+.sra { padding-left: 1.5rem; margin-top: 1.75rem; }
 
 /* III */
 .expertise article { padding: 1.5rem 0; border-top: 1px solid var(--line-cream); }
@@ -153,6 +155,7 @@ body:has(.contents[open]) { overflow: hidden; }
 .price span { font: 400 .9375rem/1 var(--sans); color: var(--soft); }
 .note { grid-column: 1 / -1; color: var(--soft); font-size: .9375rem; }
 .bill .fine { text-align: center; max-width: 30rem; margin-inline: auto; }
+.bill .button { display: flex; width: fit-content; margin: 1.75rem auto 0; }
 
 /* VI */
 .questions { padding-top: 0; }
@@ -173,6 +176,7 @@ body:has(.contents[open]) { overflow: hidden; }
 .contact-intro h2 { font-size: 2.375rem; margin-bottom: 1rem; }
 .letter { background: var(--cream); color: var(--ink); max-width: 42rem; margin-inline: auto; padding: 2rem 1.25rem; }
 .salutation { font: italic 400 1.5rem/1.3 var(--serif); color: var(--burgundy); }
+.sign-off { font: italic 400 1.125rem/1.4 var(--serif); color: var(--burgundy); }
 form { display: grid; gap: 1.35rem; }
 .field { min-width: 0; }
 label { display: block; font: 400 1.0625rem/1.5 var(--serif); }
@@ -219,17 +223,18 @@ form .button { justify-self: start; margin-top: .5rem; }
   .imprint { display: block; position: absolute; bottom: 1.5rem; }
   .opener { font-size: 2.875rem; margin-bottom: 2.75rem; }
   .columns { columns: 2; column-gap: 3rem; max-width: 56rem; margin-inline: auto; }
-  .columns > p { break-inside: avoid; }
+  .columns > p { orphans: 2; widows: 2; }
   .quote-row { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 3rem; max-width: 56rem; margin: 5rem auto 0; }
   .quote-row blockquote { margin: 0; }
   .quote-row blockquote p { font-size: 2.125rem; }
   .career { border: 0; position: relative; max-width: 50rem; margin-inline: auto; }
   .career::before { content: ""; position: absolute; left: 33%; top: .5rem; bottom: 0; width: 1px; background: var(--burgundy); }
   .career li { display: grid; grid-template-columns: 33% 1fr; padding: 0 0 2.75rem; }
+  .career li:last-child { padding-bottom: 1.25rem; }
   .career li::before { left: 33%; top: .8rem; width: 1.1rem; }
   .career li > div { padding-left: 2rem; max-width: 30rem; }
   .years { text-align: right; padding-right: 2rem; font-size: 1.0625rem; }
-  .sra { margin-top: 3rem; }
+  .sra { max-width: 50rem; margin: 0 auto; padding-top: .25rem; padding-left: calc(min(100%, 50rem) * .33 + 2rem); }
   .expertise { display: grid; grid-template-columns: 1fr 1fr; row-gap: 2.5rem; max-width: 68rem; margin-inline: auto; }
   .expertise article { padding: 0 1.75rem !important; border: 0; border-left: 1px solid var(--line-cream); }
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; max-width: 60rem; margin-inline: auto; }
